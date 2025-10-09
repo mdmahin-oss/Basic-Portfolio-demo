@@ -163,13 +163,14 @@ export const Home = () => {
           onMouseLeave={handleCardMouseLeave}
           whileHover={{ scale: 1.05 }}
         >
-          <motion.img
-  src="/Me.png"
-  alt="Mahin Zaman"
-  className="w-full rounded-3xl shadow-[0_0_40px_rgba(59,130,246,0.3)] border border-white/10"
-  animate={{ y: [0, -12, 0] }}
-  transition={{ repeat: Infinity, duration: 4, ease: "easeInOut" }}
-/>
+         <motion.img
+            src={`${import.meta.env.BASE_URL}/Me.png`}
+            alt="Mahin Zaman"
+            className="w-full rounded-3xl shadow-[0_0_40px_rgba(59,130,246,0.3)] border border-white/10"
+            animate={{ y: [0, -12, 0] }}
+            transition={{ repeat: Infinity, duration: 4, ease: "easeInOut" }}
+          />
+        </motion.div>
 
 
         {/* Glow behind card */}
@@ -182,5 +183,6 @@ export const Home = () => {
     </section>
   );
 };
+
 
 
