@@ -1,5 +1,7 @@
 import { useState, useEffect } from "react";
 import { motion, useMotionValue, useTransform } from "framer-motion";
+import { RevealOnScroll } from "../RevealOnScroll";
+import emailjs from "emailjs-com";
 
 
 export const Home = () => {
@@ -180,3 +182,4 @@ export const Home = () => {
     </section>
   );
 };
+
